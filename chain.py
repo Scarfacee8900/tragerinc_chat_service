@@ -192,7 +192,8 @@ from urllib3.util.retry import Retry
 
 
 api_key = config("HF_API_KEY")
-FASTAPI_BASE_URL = "http://localhost:8000"
+#FASTAPI_BASE_URL = "http://localhost:8000"
+FASTAPI_BASE_URL = "https://tragerinc-data-service-zn3v.onrender.com/"  # Flexible configuration for different environments
 
 client = InferenceClient(api_key=api_key)
 
